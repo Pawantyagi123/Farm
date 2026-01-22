@@ -1,0 +1,49 @@
+.toggle-checkbox:checked {
+  left: 0;
+  border-color: #68D391;
+}
+
+.toggle-checkbox:checked + .toggle-label {
+  background-color: #68D391;
+  right: 0;
+}
+
+.toggle-checkbox {
+  right: 0;
+  transition: all 0.3s;
+}
+
+.toggle-label {
+  transition: background-color 0.3s;
+}
+
+.scroll-bar {
+  scrollbar-width: thin;
+  scrollbar-color: #4caf50 #e8f5e9;
+  
+}
+
+/* Chrome, Edge, Safari */
+.scroll-bar::-webkit-scrollbar {
+  width: 5px;
+ 
+}
+
+.scroll-bar::-webkit-scrollbar-track {
+  background: #e8f5e9; /* Light green */
+  border-radius: 10px;
+  
+}
+
+.scroll-bar::-webkit-scrollbar-thumb {
+  background: #4caf50; /* Green thumb */
+  border-radius: 10px;
+  
+}
+
+.scroll-bar::-webkit-scrollbar-thumb:hover {
+  background: #43a047;
+  
+}
+
+
